@@ -1,5 +1,9 @@
 Development Team: 
-- Network: ImMohika, Forge096
-- SkyBlock: Mohamad82, Syrent231
+Project Manager: **ImMohika**
+Network Developer: **ImMohika, FORGE096**
+SkyBlock Development: **Syrent231, Mohamad82**
 
-Developed with 💗 by SayanDevelopment x Zaiko.ir
+MadGames Development: **Hellish_Arash**
+In-Active Manager/Developer: **TheWylot**
+
+Developed with 💗 by **SayanDevelopment x Zaiko.ir**
