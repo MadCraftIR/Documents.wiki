@@ -17,7 +17,7 @@
 
 ### /playtime top total
 🔸 EN: Shows total 5 top players playtime leaderboard   
-🔹 FA: Leaderboarde 5 Nafare Aval Playtime Besoorate Koli Ro Neshon Mide. (Be Soorate Koli Yani Az Avalin Rooz Bad Az Reset Shodan/Setup Avalie System  
+🔹 FA: Leaderboarde 5 Nafare Aval Playtime Besoorate Koli Ro Neshon Mide. (Be Soorate Koli Yani Az Avalin Rooz Bad Az Reset Shodan/Setup Avalie System
  Playtime)
 
 ### ❓ How we can see other games playtime?
